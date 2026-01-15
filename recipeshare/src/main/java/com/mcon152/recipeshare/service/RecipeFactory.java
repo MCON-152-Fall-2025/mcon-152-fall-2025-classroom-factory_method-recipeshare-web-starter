@@ -13,6 +13,9 @@ public class RecipeFactory {
             case "VEGETARIAN":
                 out = new VegetarianRecipe();
                 break;
+            case "SOUP":
+                out = new SoupRecipe();
+                break;
             case "DESSERT":
                 out = new DessertRecipe();
                 break;
