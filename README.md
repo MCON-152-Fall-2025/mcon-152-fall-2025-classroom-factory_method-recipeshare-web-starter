@@ -1,5 +1,8 @@
 # RecipeShare
-
+I edited this file yay!!How to run the application using Maven:
+mvn spring-boot:run
+How to access it locally using SSH port forwarding:
+ssh -L 8082:localhost:8081 -p 5005 student@<your-vm-hostname>
 RecipeShare is a web application built with Spring Boot that allows users to create, search, and share recipes. The goal of RecipeShare is to provide an easy-to-use platform for discovering new recipes, sharing your own, and connecting with other cooking enthusiasts.
 
 ## Goals
