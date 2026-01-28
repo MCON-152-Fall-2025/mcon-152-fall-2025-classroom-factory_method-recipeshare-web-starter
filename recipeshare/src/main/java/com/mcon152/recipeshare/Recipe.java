@@ -40,6 +40,9 @@ public class Recipe {
         this.servings = servings;
     }
 
+    public Recipe(long l, String cake, String deliciousCake, String s, String mixAndBake) {
+    }
+
     // Getters and setters
     public Long getId() { return id; }
     public void setId(Long id) { this.id = id; }
@@ -62,5 +65,3 @@ public class Recipe {
     // Read-only access to discriminator value
     public String getRecipeType() { return recipeType; }
 }
-
-
